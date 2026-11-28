@@ -63,4 +63,4 @@ jobs:
         run: uv sync
 
       - name: Run BASA Evals Release Gate (pilot_210)
-        run: uv run --with "basa-evals>=0.1.1" basa-eval run --suite pilot_210 --system basa-full --output "${{ runner.temp }}/pilot_210.json"
+        run: uv run --with "basa-evals>=0.2.0" basa-eval run --suite pilot_210 --system basa-full --output "${{ runner.temp }}/pilot_210.json"
