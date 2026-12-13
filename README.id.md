@@ -407,7 +407,7 @@ uv run pytest -m slow
 ### Suite evaluasi (`basa-evals`)
 
 ```bash
-uv run --with "basa-evals>=0.1.1" basa-eval run --suite pilot_210 --system basa-full
+uv run --with "basa-evals>=0.2.1" basa-eval run --suite pilot_210 --system basa-full
 ```
 
 ### Dependensi opsional
